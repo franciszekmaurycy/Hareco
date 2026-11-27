@@ -1,0 +1,25 @@
+server:
+  port: 8082
+  tomcat:
+    threads:
+      max: 20
+  compression:
+    enabled: true
+    mime-types: application/json
+
+spring:
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+      accept-float-as-int: false
+
+harce:
+  catalog-path: ${HARCE_CATALOG_PATH:data/games_catalog.json}
+  cache-ttl-seconds: 300
+  cache-max-entries: 500
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus

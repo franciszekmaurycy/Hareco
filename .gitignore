@@ -1,0 +1,24 @@
+# Secrets & local env
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+offline/progress_*.json
+offline/calib_*.json
+offline/sample_*.json
+
+# Gradle & Java
+.gradle/
+build/
+**/build/
+out/
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
